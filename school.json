@@ -13,7 +13,7 @@
     { "kind": "test", "grade": 6, "half": 1, "topic": "hebrew", "title": "מבחן בעברית",
       "dates": { "מעוף": "2026-12-16", "דיאלוג": "2026-12-18", "מקוריות": "2026-12-15", "חדשנות": "2026-12-14" } },
     { "kind": "test", "grade": 6, "half": 1, "topic": "math", "title": "מבחן במתמטיקה",
-      "dates": { "מעוף": "2026-12-31", "דיאלוג": "2026-12-27", "מקוריות": "2026-12-29", "חדשנות": "2026-12-30" } },
+      "dates": { "מעוף": "2026-12-31", "דיאלוג": "2026-12-27", "מקוריות": "2026-12-29", "חדשנות": "2026-12-30" }, "game": "math-test-2" },
     { "kind": "test", "grade": 6, "half": 1, "topic": "english", "title": "מבחן באנגלית",
       "dates": { "מעוף": "2027-01-13", "דיאלוג": "2027-01-13", "מקוריות": "2027-01-14", "חדשנות": "2027-01-14" } },
 
@@ -36,6 +36,7 @@
     { "grade": 2, "topic": "hebrew",  "dir": "shoresh-b-2",     "icon": "👕", "color": "green",  "title": "הכתבה 2: השורש\u00a0ל.ב.שׁ", "desc": "שורש וניקוד", "date": "2026-11-09", "isNew": 1 },
     { "grade": 2, "topic": "hebrew",  "dir": "shoresh-b-3",     "icon": "🧙‍♂️", "color": "green",  "title": "הכתבה 3: השורש\u00a0ק.ס.מ", "desc": "שורש וניקוד", "date": "2026-11-21", "isNew": 1 },
     { "grade": 2, "topic": "hebrew",  "dir": "shoresh-b",       "icon": "🧩", "color": "orange", "title": "הכתבה 1: השורש\u00a0שׂ.ח.ק", "desc": "שורש וניקוד", "date": "2026-11-02", "isNew": 1 },
+    { "grade": 6, "topic": "math",    "dir": "math-test-2",     "icon": "🪐", "color": "blue",   "title": "משימת המבחן במתמטיקה", "desc": "שברים, עשרוניים, מנסרות ופירמידות · חזרה למבחן", "date": "2026-12-04", "isNew": 1 },
     { "grade": 6, "topic": "math",    "dir": "math-adventure",  "icon": "➗", "color": "blue",   "title": "הרפתקת המתמטיקה", "desc": "שברים, עשרוניים וגיאומטריה", "date": "2026-10-30", "isNew": 1 },
     { "grade": 6, "topic": "english", "dir": "english-test",    "icon": "🚀", "color": "blue",   "title": "משימת המבחן באנגלית", "desc": "<bdi dir=\"ltr\">Present Simple &amp; Progressive</bdi> · חזרה למבחן", "date": "2026-11-12", "isNew": 1 },
     { "grade": 6, "topic": "english", "dir": "words-adventure-4", "icon": "🔤", "color": "pink", "title": "הרפתקת המילים 4 - הכתבה 17.12", "desc": "אנגלית · <bdi dir=\"ltr\">problem, improve...</bdi>", "date": "2026-11-27", "isNew": 1 },
