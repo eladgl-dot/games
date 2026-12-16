@@ -1,7 +1,7 @@
 // Network-first: online users always get the newest games; offline falls back to the saved copy.
-const CACHE = "games-v19";
+const CACHE = "games-v20";
 const PAGES = ["./", "grade2/", "grade6/", "math-adventure/", "words-adventure/", "words-adventure-2/", "words-adventure-3/", "words-adventure-4/", "english-test/", "math-test-2/", "science-adventure/", "smichut/",
-  "words-b-animals/", "words-b-colors/", "words-b-food/", "words-b-home/", "words-b-body/", "shoresh-b/", "shoresh-b-2/", "shoresh-b-3/", "shoresh-b-4/",
+  "words-b-animals/", "words-b-colors/", "words-b-food/", "words-b-home/", "words-b-body/", "shoresh-b/", "shoresh-b-2/", "shoresh-b-3/", "shoresh-b-4/", "shoresh-b-5/",
   "manifest.webmanifest", "pwa.js", "site.js", "school.json", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", e => {
